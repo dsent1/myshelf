@@ -1,0 +1,24 @@
+{
+  "items": [
+    { "id": 1, "title": "The Anthropocene Reviewed", "creator": "John Green", "year": 2021, "genre": "Nonfiction", "status": "done", "rating": 5, "note": "Read, that took a while.", "owner": "alice" },
+    { "id": 2, "title": "Dune", "creator": "Frank Herbert", "year": 1965, "genre": "Science Fiction", "status": "done", "rating": 5, "note": "Read, that took a while.", "owner": "alice" },
+    { "id": 3, "title": "Frank Kafka's short story collection", "creator": "Franz Kafka", "year": 1971, "genre": "Literary Fiction", "status": "active", "rating": null, "note": null, "owner": "bob" },
+    { "id": 4, "title": "Old man and the Sea", "creator": "Ernest Hemingway", "year": 1952, "genre": "Literary Fiction", "status": "done", "rating": 5, "note": "Read, that took a while.", "owner": "bob" },
+    { "id": 5, "title": "Piranesi", "creator": "Susanna Clarke", "year": 2020, "genre": "Fantasy", "status": "done", "rating": 5, "note": "Read, that took a while.", "owner": "alice" },
+    { "id": 6, "title": "Dune", "creator": "Frank Herbert", "year": 1965, "genre": "Science Fiction", "status": "want", "rating": null, "note": null, "owner": "bob" },
+    { "id": 7, "title": "Dune 2", "creator": "Frank Herbert", "year": 1969, "genre": "Science Fiction", "status": "active", "rating": null, "note": null, "owner": "alice" },
+    { "id": 8, "title": "The Fault in Our Stars", "creator": "John Green", "year": 2012, "genre": "Young Adult", "status": "done", "rating": 4, "note": "Read, that took a while.", "owner": "bob" },
+    { "id": 9, "title": "Looking for Alaska", "creator": "John Green", "year": 2005, "genre": "Young Adult", "status": "dropped", "rating": 2, "note": null, "owner": "alice" },
+    { "id": 10, "title": "Paper Towns", "creator": "John Green", "year": 2008, "genre": "Young Adult", "status": "want", "rating": null, "note": null, "owner": "bob" },
+    { "id": 11, "title": "Turtles All the Way Down", "creator": "John Green", "year": 2017, "genre": "Young Adult", "status": "want", "rating": null, "note": null, "owner": "alice" },
+    { "id": 12, "title": "Dune Messiah", "creator": "Frank Herbert", "year": 1969, "genre": "Science Fiction", "status": "active", "rating": null, "note": null, "owner": "bob" },
+    { "id": 13, "title": "Children of Dune", "creator": "Frank Herbert", "year": 1976, "genre": "Science Fiction", "status": "want", "rating": null, "note": null, "owner": "alice" },
+    { "id": 14, "title": "God Emperor of Dune", "creator": "Frank Herbert", "year": 1981, "genre": "Science Fiction", "status": "dropped", "rating": 3, "note": null, "owner": "bob" },
+    { "id": 15, "title": "The Metamorphosis", "creator": "Franz Kafka", "year": 1915, "genre": "Literary Fiction", "status": "done", "rating": 4, "note": "Read, that took a while.", "owner": "alice" },
+    { "id": 16, "title": "The Trial", "creator": "Franz Kafka", "year": 1925, "genre": "Literary Fiction", "status": "dropped", "rating": 2, "note": null, "owner": "bob" },
+    { "id": 17, "title": "The Castle", "creator": "Franz Kafka", "year": 1926, "genre": "Literary Fiction", "status": "dropped", "rating": 1, "note": null, "owner": "alice" },
+    { "id": 18, "title": "A Farewell to Arms", "creator": "Ernest Hemingway", "year": 1929, "genre": "Literary Fiction", "status": "active", "rating": null, "note": null, "owner": "bob" },
+    { "id": 19, "title": "For Whom the Bell Tolls", "creator": "Ernest Hemingway", "year": 1940, "genre": "Literary Fiction", "status": "want", "rating": null, "note": null, "owner": "alice" },
+    { "id": 20, "title": "Jonathan Strange & Mr Norrell", "creator": "Susanna Clarke", "year": 2004, "genre": "Fantasy", "status": "done", "rating": 5, "note": "Read, that took a while.", "owner": "bob" }
+  ]
+}

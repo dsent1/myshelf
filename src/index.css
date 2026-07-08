@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/* class-driven dark variant, toggled on <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --cream: #efe6d1;
+  --cream-card: #f7f1e1;
+  --tan-border: #d8c8a6;
+  --ink: #43392a;
+}
+
+body {
+  font-family: "Segoe UI", ui-rounded, "Nunito", system-ui, -apple-system,
+    "Helvetica Neue", sans-serif;
+  letter-spacing: 0.01em;
+}
+
+/* vintage static-html style button: beveled, tan, slightly glossy */
+.btn-vintage {
+  border: 1px solid #b9a980;
+  border-radius: 6px;
+  background: linear-gradient(#fbf6e8, #e7dabd);
+  color: #4a4030;
+  box-shadow: inset 0 1px 0 #fffdf6, 0 1px 2px rgba(70, 55, 30, 0.2);
+  transition: filter 0.1s ease;
+}
+.btn-vintage:hover {
+  filter: brightness(1.03);
+}
+.btn-vintage:active {
+  box-shadow: inset 0 2px 4px rgba(70, 55, 30, 0.3);
+}
+
+.dark .btn-vintage {
+  border-color: #6a5f48;
+  background: linear-gradient(#4a4234, #3a332a);
+  color: #ece2cd;
+  box-shadow: inset 0 1px 0 rgba(255, 250, 235, 0.08),
+    0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+/* pressed-in variant for the active route link */
+.btn-vintage.is-active {
+  background: linear-gradient(#ddc9a0, #cbb483);
+  color: #3a2f1c;
+  box-shadow: inset 0 2px 4px rgba(70, 55, 30, 0.35);
+}
+.dark .btn-vintage.is-active {
+  background: linear-gradient(#39322a, #2d2820);
+  color: #f0d9a8;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.45);
+}
