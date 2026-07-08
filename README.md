@@ -41,3 +41,15 @@ or just paste `?owner=alice`, and the shelf filters with no login required.
 
 screenshots:
 
+The catalog in light mode:
+
+![Catalog page](docs/catalog.png)
+
+A book's detail page with status, rating, note, and the "more like this" section:
+
+![Book detail page](docs/detail.png)
+
+The dropped list in dark mode with compact density:
+
+![Dark theme, compact density](docs/dark-compact.png)
+
